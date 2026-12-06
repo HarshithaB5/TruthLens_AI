@@ -1,4 +1,5 @@
-﻿# Python environment
+﻿
+# Python environment
 venv/
 __pycache__/
 *.py[cod]
@@ -37,20 +38,8 @@ dist/
 text_upload/
 temp_sklearn_check/
 
-# Exclude old visual model checkpoints
-visual_model/best_visual_model.pth
-visual_model/best_visual_model_backup.pth
-visual_model/pretrained_visual_model.pth
-visual_model/pretrained_visual_model_original_split.pth
-visual_model/pretrained_visual_model_stratified.pth
-visual_model/pretrained_visual_model_stratified_v1.pth
-visual_model/pretrained_visual_model_stratified_v2.pth
-visual_model/pretrained_visual_model_stratified_v3_a.pth
-visual_model/sample_visual_model.pth
-
-# Unneeded root files
-0
-'
+# Visual model checkpoints
+visual_model/*.pth
 
 # Dataset-derived transcript data
 text_model/truthlens_cleaned_text.csv

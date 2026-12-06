@@ -1,0 +1,50 @@
+{
+    "experiment": "v5c",
+    "description": "V5-C grouped training dataset with partially fine-tuned ImageNet-pretrained ResNet18 layer4 and classification head, using L2 regularization through Adam weight decay",
+    "split_csv": "reports/v5_dataset_split.csv",
+    "class_names": [
+        "Real",
+        "Fake"
+    ],
+    "class_mapping": {
+        "real": 0,
+        "fake": 1
+    },
+    "frames_per_video": 5,
+    "image_size": [
+        224,
+        224
+    ],
+    "training_augmentation": {
+        "horizontal_flip_probability": 0.5,
+        "brightness_factor": [
+            0.9,
+            1.1
+        ],
+        "contrast_factor": [
+            0.9,
+            1.1
+        ]
+    },
+    "validation_preprocessing": "resize, tensor, ImageNet normalize",
+    "batch_size": 8,
+    "max_epochs": 15,
+    "early_stopping_patience": 4,
+    "minimum_validation_loss_delta": 0.001,
+    "head_learning_rate": 0.001,
+    "backbone_learning_rate": 1e-05,
+    "fine_tune_layer4": true,
+    "trainable_layers": [
+        "layer4",
+        "fc"
+    ],
+    "backbone_frozen": false,
+    "optimizer": "Adam",
+    "weight_decay": 0.0001,
+    "regularization": "L2 regularization through Adam weight_decay",
+    "decision_threshold_for_validation_metrics": 0.5,
+    "threshold_tuning": false,
+    "checkpoint_selection_metric": "binary cross entropy of per-video mean Fake probability",
+    "seed": 42,
+    "device": "cpu"
+}
