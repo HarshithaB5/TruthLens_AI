@@ -1,0 +1,187 @@
+{
+    "config": {
+        "experiment": "v5e",
+        "description": "V5-E grouped training dataset with partially fine-tuned ImageNet-pretrained ResNet18 layer4 and classification head, using label smoothing regularization",
+        "label_smoothing": 0.05,
+        "training_loss": "CrossEntropyLoss with label_smoothing=0.05",
+        "validation_loss": "unsmoothed per-video binary cross entropy",
+        "split_csv": "reports/v5_dataset_split.csv",
+        "class_names": [
+            "Real",
+            "Fake"
+        ],
+        "class_mapping": {
+            "real": 0,
+            "fake": 1
+        },
+        "frames_per_video": 5,
+        "image_size": [
+            224,
+            224
+        ],
+        "training_augmentation": {
+            "horizontal_flip_probability": 0.5,
+            "brightness_factor": [
+                0.9,
+                1.1
+            ],
+            "contrast_factor": [
+                0.9,
+                1.1
+            ]
+        },
+        "validation_preprocessing": "resize, tensor, ImageNet normalize",
+        "batch_size": 8,
+        "max_epochs": 15,
+        "early_stopping_patience": 4,
+        "minimum_validation_loss_delta": 0.001,
+        "head_learning_rate": 0.001,
+        "backbone_learning_rate": 1e-05,
+        "fine_tune_layer4": true,
+        "optimizer": "Adam",
+        "decision_threshold_for_validation_metrics": 0.5,
+        "threshold_tuning": false,
+        "checkpoint_selection_metric": "binary cross entropy of per-video mean Fake probability",
+        "seed": 42,
+        "device": "cpu"
+    },
+    "epochs": [
+        {
+            "epoch": 1,
+            "training_frame_loss": 0.59072208279994,
+            "training_frame_accuracy": 0.6783582089552239,
+            "validation_video_metrics": {
+                "loss": 0.5915545497981013,
+                "decision_threshold": 0.5,
+                "video_count": 67,
+                "accuracy": 0.6417910447761194,
+                "precision": 0.6923076923076923,
+                "recall": 0.5294117647058824,
+                "f1": 0.6,
+                "confusion_matrix_real_fake": [
+                    [
+                        25,
+                        8
+                    ],
+                    [
+                        16,
+                        18
+                    ]
+                ],
+                "real_video_count": 33,
+                "false_positives_on_real": 8,
+                "false_positive_rate_on_real": 0.24242424242424243
+            }
+        },
+        {
+            "epoch": 2,
+            "training_frame_loss": 0.4012193739414215,
+            "training_frame_accuracy": 0.8373134328358209,
+            "validation_video_metrics": {
+                "loss": 0.6240685460051655,
+                "decision_threshold": 0.5,
+                "video_count": 67,
+                "accuracy": 0.6417910447761194,
+                "precision": 0.65625,
+                "recall": 0.6176470588235294,
+                "f1": 0.6363636363636364,
+                "confusion_matrix_real_fake": [
+                    [
+                        22,
+                        11
+                    ],
+                    [
+                        13,
+                        21
+                    ]
+                ],
+                "real_video_count": 33,
+                "false_positives_on_real": 11,
+                "false_positive_rate_on_real": 0.3333333333333333
+            }
+        },
+        {
+            "epoch": 3,
+            "training_frame_loss": 0.2772771542196843,
+            "training_frame_accuracy": 0.9313432835820895,
+            "validation_video_metrics": {
+                "loss": 0.738510397921063,
+                "decision_threshold": 0.5,
+                "video_count": 67,
+                "accuracy": 0.6119402985074627,
+                "precision": 0.6666666666666666,
+                "recall": 0.47058823529411764,
+                "f1": 0.5517241379310345,
+                "confusion_matrix_real_fake": [
+                    [
+                        25,
+                        8
+                    ],
+                    [
+                        18,
+                        16
+                    ]
+                ],
+                "real_video_count": 33,
+                "false_positives_on_real": 8,
+                "false_positive_rate_on_real": 0.24242424242424243
+            }
+        },
+        {
+            "epoch": 4,
+            "training_frame_loss": 0.21255546710384426,
+            "training_frame_accuracy": 0.9604477611940299,
+            "validation_video_metrics": {
+                "loss": 0.7743589911802289,
+                "decision_threshold": 0.5,
+                "video_count": 67,
+                "accuracy": 0.5970149253731343,
+                "precision": 0.5813953488372093,
+                "recall": 0.7352941176470589,
+                "f1": 0.6493506493506493,
+                "confusion_matrix_real_fake": [
+                    [
+                        15,
+                        18
+                    ],
+                    [
+                        9,
+                        25
+                    ]
+                ],
+                "real_video_count": 33,
+                "false_positives_on_real": 18,
+                "false_positive_rate_on_real": 0.5454545454545454
+            }
+        },
+        {
+            "epoch": 5,
+            "training_frame_loss": 0.17921737183385822,
+            "training_frame_accuracy": 0.9798507462686568,
+            "validation_video_metrics": {
+                "loss": 0.7564394147389218,
+                "decision_threshold": 0.5,
+                "video_count": 67,
+                "accuracy": 0.6268656716417911,
+                "precision": 0.6363636363636364,
+                "recall": 0.6176470588235294,
+                "f1": 0.6268656716417911,
+                "confusion_matrix_real_fake": [
+                    [
+                        21,
+                        12
+                    ],
+                    [
+                        13,
+                        21
+                    ]
+                ],
+                "real_video_count": 33,
+                "false_positives_on_real": 12,
+                "false_positive_rate_on_real": 0.36363636363636365
+            }
+        }
+    ],
+    "best_epoch": 1,
+    "best_validation_loss": 0.5915545497981013
+}

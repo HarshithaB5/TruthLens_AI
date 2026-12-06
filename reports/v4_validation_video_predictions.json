@@ -1,0 +1,209 @@
+{
+  "experiment": "v4",
+  "checkpoint": "C:\\TruthLens_AI\\visual_model\\truthlens_visual_v4.pth",
+  "split": "validation",
+  "metrics": {
+    "loss": 0.5859906807744576,
+    "decision_threshold": 0.5,
+    "video_count": 30,
+    "accuracy": 0.6666666666666666,
+    "precision": 0.7272727272727273,
+    "recall": 0.5333333333333333,
+    "f1": 0.6153846153846154,
+    "confusion_matrix_real_fake": [
+      [
+        12,
+        3
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "real_video_count": 15,
+    "false_positives_on_real": 3,
+    "false_positive_rate_on_real": 0.2
+  },
+  "predictions": [
+    {
+      "video_id": "arabic_fake_Fake_2133",
+      "label": 1,
+      "fake_probability": 0.17677067816257477,
+      "prediction": 0
+    },
+    {
+      "video_id": "arabic_fake_Fake_2285",
+      "label": 1,
+      "fake_probability": 0.9811529278755188,
+      "prediction": 1
+    },
+    {
+      "video_id": "arabic_fake_Fake_2724",
+      "label": 1,
+      "fake_probability": 0.1600775271654129,
+      "prediction": 0
+    },
+    {
+      "video_id": "arabic_fake_Fake_701",
+      "label": 1,
+      "fake_probability": 0.9737535953521729,
+      "prediction": 1
+    },
+    {
+      "video_id": "arabic_real_Real_1379",
+      "label": 0,
+      "fake_probability": 0.39275745749473573,
+      "prediction": 0
+    },
+    {
+      "video_id": "arabic_real_Real_2169",
+      "label": 0,
+      "fake_probability": 0.06069744098931551,
+      "prediction": 0
+    },
+    {
+      "video_id": "arabic_real_Real_22",
+      "label": 0,
+      "fake_probability": 0.34755940437316896,
+      "prediction": 0
+    },
+    {
+      "video_id": "arabic_real_Real_2719",
+      "label": 0,
+      "fake_probability": 0.193095862865448,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_fake_Fake_119",
+      "label": 1,
+      "fake_probability": 0.17693336457014083,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_fake_Fake_2108",
+      "label": 1,
+      "fake_probability": 0.9388402581214905,
+      "prediction": 1
+    },
+    {
+      "video_id": "english_fake_Fake_2235",
+      "label": 1,
+      "fake_probability": 0.18414646983146668,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_fake_Fake_345",
+      "label": 1,
+      "fake_probability": 0.3970581412315369,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_fake_Fake_3923",
+      "label": 1,
+      "fake_probability": 0.5509769678115845,
+      "prediction": 1
+    },
+    {
+      "video_id": "english_real_Real_1289",
+      "label": 0,
+      "fake_probability": 0.580726808309555,
+      "prediction": 1
+    },
+    {
+      "video_id": "english_real_Real_1312",
+      "label": 0,
+      "fake_probability": 0.27405962347984314,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_real_Real_16",
+      "label": 0,
+      "fake_probability": 0.33912683129310606,
+      "prediction": 0
+    },
+    {
+      "video_id": "english_real_Real_3453",
+      "label": 0,
+      "fake_probability": 0.2398693382740021,
+      "prediction": 0
+    },
+    {
+      "video_id": "german_fake_Fake_1856",
+      "label": 1,
+      "fake_probability": 0.9874380111694336,
+      "prediction": 1
+    },
+    {
+      "video_id": "german_fake_Fake_2138",
+      "label": 1,
+      "fake_probability": 0.9920028448104858,
+      "prediction": 1
+    },
+    {
+      "video_id": "german_fake_Fake_714",
+      "label": 1,
+      "fake_probability": 0.9920157313346862,
+      "prediction": 1
+    },
+    {
+      "video_id": "german_real_Real_2314",
+      "label": 0,
+      "fake_probability": 0.2222070038318634,
+      "prediction": 0
+    },
+    {
+      "video_id": "german_real_Real_2640",
+      "label": 0,
+      "fake_probability": 0.24786554276943207,
+      "prediction": 0
+    },
+    {
+      "video_id": "german_real_Real_912",
+      "label": 0,
+      "fake_probability": 0.298719123005867,
+      "prediction": 0
+    },
+    {
+      "video_id": "hindi_fake_Fake_1419",
+      "label": 1,
+      "fake_probability": 0.18760748207569122,
+      "prediction": 0
+    },
+    {
+      "video_id": "hindi_fake_Fake_1718",
+      "label": 1,
+      "fake_probability": 0.9812807321548462,
+      "prediction": 1
+    },
+    {
+      "video_id": "hindi_fake_Fake_371",
+      "label": 1,
+      "fake_probability": 0.41876858472824097,
+      "prediction": 0
+    },
+    {
+      "video_id": "hindi_real_Real_1912",
+      "label": 0,
+      "fake_probability": 0.5912153244018554,
+      "prediction": 1
+    },
+    {
+      "video_id": "hindi_real_Real_2478",
+      "label": 0,
+      "fake_probability": 0.1781011253595352,
+      "prediction": 0
+    },
+    {
+      "video_id": "hindi_real_Real_857",
+      "label": 0,
+      "fake_probability": 0.5111867725849152,
+      "prediction": 1
+    },
+    {
+      "video_id": "hindi_real_Real_95",
+      "label": 0,
+      "fake_probability": 0.44697553515434263,
+      "prediction": 0
+    }
+  ]
+}
